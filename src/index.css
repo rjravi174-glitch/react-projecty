@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+}
+/* 
+*{
+    border:.1rem solid red;
+} */
